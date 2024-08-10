@@ -11,7 +11,7 @@ Either `miniwdl` or `Cromwell` can be used to run workflows on the HPC.
 
 ### Configuration
 
-An [example miniwdl.cfg file](miniwdl.cfg) is provided here. This should be placed at `~/.config/miniwdl.cfg` and edited to match your slurm configuration. This allows running workflows using a basic SLURM setup.
+An [example miniwdl.cfg file](../blob/main/backends/hpc/miniwdl.cfg) is provided here. This should be placed at `~/.config/miniwdl.cfg` and edited to match your slurm configuration. This allows running workflows using a basic SLURM setup.
 
 ## Installing and configuring `Cromwell`
 
@@ -21,9 +21,9 @@ Cromwell supports a number of different HPC backends; see [Cromwell's documentat
 
 ### Filling out workflow inputs
 
-Fill out any information missing in [the inputs file](singleton.hpc.inputs.json). Once you have downloaded the reference data bundle, ensure that you have replaced the `<local_path_prefix>` in the input template file with the local path to the reference datasets on your HPC.
+Fill out any information missing in [the inputs file](../blob/main/backends/hpc/singleton.hpc.inputs.json). Once you have downloaded the reference data bundle, ensure that you have replaced the `<local_path_prefix>` in the input template file with the local path to the reference datasets on your HPC.
 
-See [the inputs section of the singleton README](../../singleton.md#inputs) for more information on the structure of the inputs.json file.
+See [the inputs section of the singleton README](./singleton#inputs) for more information on the structure of the inputs.json file.
 
 #### Running via miniwdl
 
