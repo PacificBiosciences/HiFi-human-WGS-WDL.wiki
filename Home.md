@@ -116,7 +116,7 @@ If Cromwell is running in server mode, the workflow can be submitted using cURL.
 
 This section describes the inputs required for a run of the workflow. Typically, only the `humanwgs.cohort` and potentially run/backend-specific sections will be filled out by the user for each run of the workflow. Input templates with reference file locations filled out are provided [for each backend](../../blob/main/backends).
 
-Workflow inputs for each entrypoint are described in [singleton](../singleton) and [family](../family) documentation.
+Workflow inputs for each entrypoint are described in [singleton](./singleton) and [family](./family) documentation.
 
 At a high level, we have two types of inputs files:
 
@@ -134,7 +134,7 @@ Docker images definitions used by this workflow can be found in [the wdl-dockerf
 The Docker image used by a particular step of the workflow can be identified by looking at the `docker` key in the `runtime` block for the given task. Images can be referenced in the following table by looking for the name after the final `/` character and before the `@sha256:...`. For example, the image referred to here is "align_hifiasm":
 > ~{runtime_attributes.container_registry}/**align_hifiasm**@sha256:3968cb<...>b01f80fe
 
-Tool versions and Docker images used in these workflows can be found in the [tools_containers](../tools_containers) documentation.
+Tool versions and Docker images used in these workflows can be found in the [tools_containers](./tools_containers) documentation.
 
 ---
 
