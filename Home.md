@@ -26,18 +26,18 @@ Both workflows are designed to analyze human PacBio whole genome sequencing (WGS
 
 This is an actively developed workflow with multiple versioned releases, and we make use of git submodules for common tasks that are shared by multiple workflows. There are two ways to ensure you are using a supported release of the workflow and ensure that the submodules are correctly initialized:
 
-1) Download the release zips directly from a [supported release](../releases/tag/v2.0.0-rc2):
+1) Download the release zips directly from a [supported release](../releases/tag/v2.0.0-rc4):
 
   ```bash
-  wget https://github.com/PacificBiosciences/HiFi-human-WGS-WDL/releases/download/v2.0.0-rc2/hifi-human-wgs-singleton.zip
-  wget https://github.com/PacificBiosciences/HiFi-human-WGS-WDL/releases/download/v2.0.0-rc2/hifi-human-wgs-family.zip
+  wget https://github.com/PacificBiosciences/HiFi-human-WGS-WDL/releases/download/v2.0.0-rc4/hifi-human-wgs-singleton.zip
+  wget https://github.com/PacificBiosciences/HiFi-human-WGS-WDL/releases/download/v2.0.0-rc4/hifi-human-wgs-family.zip
   ```
 
 2) Clone the repository and initialize the submodules:
 
   ```bash
   git clone \
-    --depth 1 --branch v2.0.0-rc2 \
+    --depth 1 --branch v2.0.0-rc4 \
     --recursive \
     https://github.com/PacificBiosciences/HiFi-human-WGS-WDL.git
   ```
@@ -114,9 +114,9 @@ If Cromwell is running in server mode, the workflow can be submitted using cURL.
 
 ## Workflow inputs
 
-This section describes the inputs required for a run of the workflow. Typically, the sample/family specific section and potentially run/backend-specific sections will be filled out by the user for each run of the workflow. Input templates with reference file locations filled out are provided [for each backend](../../blob/main/backends).
+This section describes the inputs required for a run of the workflow. Typically, only the `humanwgs.cohort` and potentially run/backend-specific sections will be filled out by the user for each run of the workflow. Input templates with reference file locations filled out are provided [for each backend](../../blob/main/backends).
 
-Workflow inputs for each entrypoint are described in [singleton](./singleton) and [family](./family) documentation.
+Workflow inputs for each entrypoint are described in [singleton](../singleton) and [family](../family) documentation.
 
 At a high level, we have two types of inputs files:
 
@@ -134,7 +134,7 @@ Docker images definitions used by this workflow can be found in [the wdl-dockerf
 The Docker image used by a particular step of the workflow can be identified by looking at the `docker` key in the `runtime` block for the given task. Images can be referenced in the following table by looking for the name after the final `/` character and before the `@sha256:...`. For example, the image referred to here is "align_hifiasm":
 > ~{runtime_attributes.container_registry}/**align_hifiasm**@sha256:3968cb<...>b01f80fe
 
-Tool versions and Docker images used in these workflows can be found in the [tools_containers](./tools_containers) documentation.
+Tool versions and Docker images used in these workflows can be found in the [tools_containers](../tools_containers) documentation.
 
 ---
 
