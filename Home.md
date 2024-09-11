@@ -29,8 +29,8 @@ This is an actively developed workflow with multiple versioned releases, and we 
 1) Download the release zips directly from a [supported release](../releases/tag/v2.0.0-rc4):
 
   ```bash
-  wget https://github.com/PacificBiosciences/HiFi-human-WGS-WDL/releases/download/v2.0.0-rc4/hifi-human-wgs-singleton.zip
-  wget https://github.com/PacificBiosciences/HiFi-human-WGS-WDL/releases/download/v2.0.0-rc4/hifi-human-wgs-family.zip
+  wget https://github.com/PacificBiosciences/HiFi-human-WGS-WDL/releases/download/v2.0.0-rc4/hifi-human-wgs-wdl-singleton.zip
+  wget https://github.com/PacificBiosciences/HiFi-human-WGS-WDL/releases/download/v2.0.0-rc4/hifi-human-wgs-wdl-family.zip
   ```
 
 2) Clone the repository and initialize the submodules:
