@@ -16,4 +16,5 @@
 | String | svpack_pop_vcf_indices | Comma-delimited array of structural variant population VCF index paths |  |
 
 [^1]: Technically this value is interpreted as String by WDL, but slivar expects a Float, e.g, `0.03`.
+
 [^2]: Technically these values are interpreted as String by WDL, but slivar expects an Int.

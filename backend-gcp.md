@@ -6,7 +6,7 @@
 
 ### Filling out workflow inputs
 
-Fill out any information missing in [the inputs file](../blob/main/backends/gcp/singleton.gcp.inputs.json).
+Fill out any information missing in [the inputs file](https://github.com/PacificBiosciences/HiFi-human-WGS-WDL/blob/main/backends/gcp/singleton.gcp.inputs.json).
 
 See [the inputs section of the singleton README](./singleton#inputs) for more information on the structure of the inputs.json file.
 

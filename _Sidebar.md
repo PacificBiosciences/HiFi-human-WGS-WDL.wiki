@@ -1,24 +1,28 @@
-# 
+# PacBio WGS Variant Pipeline
 
-## workflows
+[Readme](./Home)
+
+## Workflows
 
 - [singleton.wdl](./singleton)
 - [family.wdl](./family)
 
-## subworkflows
+## Subworkflows
 
 - [deepvariant.wdl](./deepvariant)
 - [pharmcat.wdl](./pharmcat)
 - [tertiary.wdl](./tertiary)
 
-## reference inputs and dependencies
+## Reference Inputs and Dependencies
 
 - [ref_map file](./ref_map)
 - [tertiary_map file](./tertiary_map)
-- [tools and containers](./tools_containers)
-- [gpu](./gpu)
+- [Tools and Containers](./tools_containers)
+- [GPU support](./gpu)
 
-## backends
-- [hpc](./backend-hpc)
-- [azure](./backend-azure)
-- [gcp](./backend-gcp)
+## Backends
+
+- [HPC](./backend-hpc)
+- [AWS Healthomics](./backend-aws-healthomics)
+- [Azure](./backend-azure)
+- [GCP](./backend-gcp)

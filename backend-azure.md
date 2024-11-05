@@ -10,7 +10,7 @@ Workflows can be run in Azure by setting up [Cromwell on Azure (CoA)](https://gi
 
 ### Filling out workflow inputs
 
-Fill out any information missing in [the inputs file](../blob/main/backends/azure/singleton.azure.inputs.json).
+Fill out any information missing in [the inputs file](https://github.com/PacificBiosciences/HiFi-human-WGS-WDL/blob/main/backends/azure/singleton.azure.inputs.json).
 
 See [the inputs section of the main README](./singleton#inputs) for more information on the structure of the inputs.json file.
 
@@ -24,4 +24,4 @@ To use Azure reference data, add the following line to your `containers-to-mount
 
 `https://datasetpbrarediseases.blob.core.windows.net/dataset?si=public&spr=https&sv=2021-06-08&sr=c&sig=o6OkcqWWlGcGOOr8I8gCA%2BJwlpA%2FYsRz0DMB8CCtCJk%3D`
 
-The [Azure input file template](../blob/main/backends/azure/singleton.azure.inputs.json) has paths to the reference files in this blob storage prefilled.
+The [Azure input file template](https://github.com/PacificBiosciences/HiFi-human-WGS-WDL/blob/main/backends/azure/singleton.azure.inputs.json) has paths to the reference files in this blob storage prefilled.
