@@ -84,7 +84,7 @@ flowchart TD
 | File | stats_file | Table of summary statistics |  |
 | File | bam_stats | BAM stats | Per-read length and read-quality |
 | File | read_length_plot | Read length plot |  |
-| File | read_quality_plot | Read quality plot |  |
+| File? | read_quality_plot | Read quality plot |  |
 | File | merged_haplotagged_bam | Merged, haplotagged alignments | Includes unmapped reads |
 | File | merged_haplotagged_bam_index |  |  |
 | File | mosdepth_summary | Summary of aligned read depth. |  |
@@ -200,10 +200,10 @@ flowchart TD
 | Type | Name | Description | Notes |
 | ---- | ---- | ----------- | ----- |
 | File | pbstarphase_json | PBstarPhase JSON | Haplotype calls for PGx loci |
-| File | pharmcat_match_json | PharmCAT match JSON |  |
-| File | pharmcat_phenotype_json | PharmCAT phenotype JSON |  |
-| File | pharmcat_report_html | PharmCAT report HTML |  |
-| File | pharmcat_report_json | PharmCAT report JSON |  |
+| File? | pharmcat_match_json | PharmCAT match JSON |  |
+| File? | pharmcat_phenotype_json | PharmCAT phenotype JSON |  |
+| File? | pharmcat_report_html | PharmCAT report HTML |  |
+| File? | pharmcat_report_json | PharmCAT report JSON |  |
 
 ### Tertiary Analysis
 
