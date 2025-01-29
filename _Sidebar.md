@@ -26,3 +26,4 @@
 - [AWS Healthomics](./backend-aws-healthomics)
 - [Azure](./backend-azure)
 - [GCP](./backend-gcp)
+- [DNAnexus](./backend-dnanexus)
