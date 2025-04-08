@@ -38,7 +38,7 @@ flowchart TD
     samtools_merge --> trgt_dropouts["TR coverage dropouts"]
     samtools_merge --> deepvariant["DeepVariant"]
   end
-  subgraph "`**Joint Calling**`"
+  subgraph "`**Joint Calling (all samples)**`"
     deepvariant --> glnexus["GLnexus (joint-call small variants)"]
     pbsv_discover --> pbsv_call["PBSV call"]
     glnexus --> split_glnexus["split small variant vcf by sample"]
