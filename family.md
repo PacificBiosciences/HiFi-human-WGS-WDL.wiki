@@ -57,7 +57,7 @@ flowchart TD
     hiphase --> pharmcat["PharmCat"]
     starphase --> pharmcat
   end
-  subgraph " "
+  subgraph "**(gather all samples)**"
     hiphase --> merge_small_variants["bcftools merge small variants"]
     hiphase --> merge_svs["bcftools merge SV"]
     hiphase --> trgt_merge["trgt merge"]
