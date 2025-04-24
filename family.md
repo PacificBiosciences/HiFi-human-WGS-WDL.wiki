@@ -33,19 +33,19 @@ flowchart TD
     pbmm2_align --> samtools_merge["samtools merge"]
     samtools_merge --> mosdepth["mosdepth"]
     samtools_merge --> paraphase["Paraphase"]
-    samtools_merge --> hificnv
+    samtools_merge --> hificnv["HiFiCNV"]
     samtools_merge --> trgt["TRGT"]
     samtools_merge --> trgt_dropouts["TR coverage dropouts"]
     samtools_merge --> deepvariant["DeepVariant"]
+    samtools_merge --> hiphase["HiPhase"]
   end
-  subgraph "`**Joint Calling (all samples)**`"
+  subgraph "`**Joint Calling**`"
     deepvariant --> glnexus["GLnexus (joint-call small variants)"]
     pbsv_discover --> pbsv_call["PBSV call"]
     glnexus --> split_glnexus["split small variant vcf by sample"]
     pbsv_call --> split_pbsv["split SV vcf by sample"]
   end
   subgraph "`**Phasing and Downstream (per-sample)**`"
-    samtools_merge --> hiphase["HiPhase"]
     split_glnexus --> hiphase
     trgt --> hiphase
     split_pbsv --> hiphase
@@ -57,7 +57,7 @@ flowchart TD
     hiphase --> pharmcat["PharmCat"]
     starphase --> pharmcat
   end
-  subgraph "**(gather all samples)**"
+  subgraph " "
     hiphase --> merge_small_variants["bcftools merge small variants"]
     hiphase --> merge_svs["bcftools merge SV"]
     hiphase --> trgt_merge["trgt merge"]
