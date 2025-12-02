@@ -1,6 +1,6 @@
 # PacBio Human WGS Variant Pipeline on DNAnexus
 
-The PacBio Human WGS Variant Pipeline is an analysis workflow for PacBio HiFi human whole genome sequencing data, with joint calling for related samples.
+The PacBio Human WGS Variant Pipeline is an analysis workflow for PacBio HiFi human whole genome sequencing data, with joint calling for related samples.  The current version of this workflow on DNAnexus, v3.0.2-dx, is equivalent to [v3.0.2](https://github.com/PacificBiosciences/HiFi-human-WGS-WDL/releases/tag/v3.0.2) of the workflow on GitHub.
 
 Templates and instructions for how to submit the `Family struct` input on the DNAnexus platform are provided in the [Example JSON Documents](#example-json-documents) and [Submitting to DNAnexus](#submitting-to-dnanexus) sections below.
 
@@ -11,10 +11,8 @@ The workflow has the following inputs:
 | Type | Name | Description | Notes |
 | ---- | ---- | ----------- | ----- |
 | File chooser | Family struct | One or more files corresponding to the sample data described in your Family struct JSON below. | 
-| File chooser | TRGT Tandem Repeat Definitions | BED file containing repeat coordinates and information about the repeat structure. | The default file should be sufficient for most use cases. |
 | Struct | Family struct | Family struct JSON describing samples, relationships, and unaligned BAM paths. | See below for more information. |
 | Integer | GLnexus memory override | Override GLnexus memory request (GB) | Optional. Should only be specified if GLnexus step fails. |
-| Integer | PBSV memory override | Override PBSV call memory request (GB) | Optional. Should only be specified if PBSV step fails. |
 | String | Phenotypes | [Human Phenotype Ontology](https://hpo.jax.org/) Comma-delimited string of (HPO) phenotypes associated with the affected proband. | For example, if the proband has seizures and hypotonia, then the `phenotypes` string would be `HP:0001250,HP:0001252`. |
 | Boolean | Run tertiary analysis | Whether to run tertiary analysis for small variants and structural variants | Default: `true` |
 
@@ -40,7 +38,7 @@ A `Sample` struct contains sample specific data and metadata. The struct has the
 | Type | Name | Description | Notes |
 | ---- | ---- | ----------- | ----- |
 | String | sample_id | Unique identifier for the sample | Alphanumeric characters, periods, dashes, and underscores are allowed. |
-| String? | sex | Sample sex<br/>`["MALE", "FEMALE"]` | Optional field used by HiFiCNV and TRGT for genotyping. Allosome karyotype will default to XX unless sex is specified as `"MALE"`.  Used for tertiary analysis X-linked inheritance filtering. |
+| String? | sex | Sample sex<br/>`["MALE", "FEMALE"]` | Allosome karyotype will default to XX unless sex is specified as `"MALE"`. **Note**: Sex is inferred from coverage of chrY and used to set expected allosome karyotype for TRGT and Paraphase, so this field is optional.  If sample sex is provided by the user, it will be compared against the inferred sex and discrepancies will be reported in the `msg` and `msg_file` outputs. |
 | Boolean | affected | Affected status | If set to `true`, sample is described as being affected by all HPO terms in `phenotypes`.<br/>If set to `false`, sample is described as not being affected by all HPO terms in `phenotypes`. |
 | Array\[File\] | hifi_reads | Array of [DNAnexus links](https://documentation.dnanexus.com/user/projects/path-resolution#dnanexus-links) for HiFi reads in unaligned BAM format. | |
 | String? | father_id | sample_id of father (optional) | |
