@@ -7,16 +7,16 @@
 - [singleton.wdl](./singleton)
 - [family.wdl](./family)
 
-## Subworkflows
+## Tasks and Subworkflows
 
 - [deepvariant.wdl](./deepvariant)
-- [pharmcat.wdl](./pharmcat)
-- [tertiary.wdl](./tertiary)
+- [pbmm2.wdl](./pbmm2)
+- [parabricks_deepvariant.wdl](./parabricks)
+- [trgt.wdl](./trgt)
 
 ## Reference Inputs and Dependencies
 
-- [ref_map file](./ref_map)
-- [tertiary_map file](./tertiary_map)
+- [Tools](./tools)
 - [Tools and Containers](./tools_containers)
 - [GPU support](./gpu)
 
